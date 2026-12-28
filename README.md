@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there! 👋 I'm Sahana
 
-<!--
-**Sahanashree-codes/sahanashree-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. Artificial Intelligence and Machine Learning Student
 
-Here are some ideas to get you started:
+💻 Aspiring AI/ML Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🌱 Currently learning C++ and Python.
+- 🤖 Interested in Artificial Intelligence.
+- 📚 Improving my programming skills.
+- 🎯 Working towards my career goals.
+
+## My Skills
+- C++
+- Python
+- Git & GitHub
+
+## My Goal
+To become a skilled AI/ML Engineer.
+
+## My Learning Journey
+Learning, Practising and Growing Every Day! 🚀
